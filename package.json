@@ -1,6 +1,10 @@
 {
   "name": "playdate-strings",
   "displayName": "Playdate Strings",
+  "repository": {
+    "url": "https://github.com/FranciscoOnt/vscode-playdate-strings"
+  },
+  "publisher": "FranciscoOntiveros",
   "description": "",
   "version": "1.0.0",
   "engines": {
@@ -14,16 +18,25 @@
     "color": "#ffc833"
   },
   "contributes": {
-    "languages": [{
-      "id": "strings",
-      "aliases": ["Playdate Localization", "strings"],
-      "extensions": [".strings"],
-      "configuration": "./language-configuration.json"
-    }],
-    "grammars": [{
-      "language": "strings",
-      "scopeName": "text.strings",
-      "path": "./syntaxes/strings.tmLanguage.json"
-    }]
+    "languages": [
+      {
+        "id": "strings",
+        "aliases": [
+          "Playdate Localization",
+          "strings"
+        ],
+        "extensions": [
+          ".strings"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "strings",
+        "scopeName": "text.strings",
+        "path": "./syntaxes/strings.tmLanguage.json"
+      }
+    ]
   }
 }
