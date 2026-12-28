@@ -1,0 +1,29 @@
+{
+  "name": "playdate-strings",
+  "displayName": "Playdate Strings",
+  "description": "",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#ffc833"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "strings",
+      "aliases": ["Playdate Localization", "strings"],
+      "extensions": [".strings"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "strings",
+      "scopeName": "text.strings",
+      "path": "./syntaxes/strings.tmLanguage.json"
+    }]
+  }
+}

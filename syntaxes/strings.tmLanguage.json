@@ -1,0 +1,52 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "Playdate Localization",
+	"patterns": [
+		{
+			"include": "#key-value-pair"
+		},
+		{
+			"include": "#comments"
+		}
+	],
+	"repository": {
+		"key-value-pair": {
+			"name": "meta.mapping.key-value.strings",
+			"begin": "(\"[^\"]*\")\\s*(=)",
+			"beginCaptures": {
+				"1": {
+					"name": "entity.name.tag.strings"
+				},
+				"2": {
+					"name": "punctuation.separator.key-value.strings"
+				}
+			},
+			"end": "(?=--|$)",
+			"patterns": [
+				{
+					"name": "string.quoted.double.strings",
+					"begin": "\"",
+					"end": "\"",
+					"patterns": [
+						{
+							"name": "constant.character.escape.strings",
+							"match": "\\\\."
+						}
+					]
+				}
+			]
+		},
+		"comments": {
+			"name": "comment.line.double-dash.strings",
+			"begin": "--",
+			"end": "$",
+			"patterns": [
+				{
+					"name": "constant.character.escape.strings",
+					"match": "\\\\."
+				}
+			]
+		}
+	},
+	"scopeName": "text.strings"
+}
